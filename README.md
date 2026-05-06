@@ -22,3 +22,12 @@ This is a robust API developed with **Laravel 11** designed to manage a catalog 
    ```bash
    git clone [https://github.com/AlejandraUrrea/Webdesign_homework12.git](https://github.com/AlejandraUrrea/Webdesign_homework12.git)
    cd api-personajes
+
+   ---
+
+## 📸 Evidence
+
+### API Operation (Postman)
+Below is a screenshot demonstrating a successful POST request to create a character and link it to a production:
+
+![API Evidence](postman_evidence.png)
