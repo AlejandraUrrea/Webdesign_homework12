@@ -1,4 +1,4 @@
-# 🎬 Movie and Series Characters API
+# Movie and Series Characters API
 
 **Homework 12: Web Application Design**
 
@@ -25,7 +25,7 @@ This is a robust API developed with **Laravel 11** designed to manage a catalog 
 
    ---
 
-## 📸 Evidence
+## Evidence
 
 ### API Operation (Postman)
 Below is a screenshot demonstrating a successful POST request to create a character and link it to a production:
